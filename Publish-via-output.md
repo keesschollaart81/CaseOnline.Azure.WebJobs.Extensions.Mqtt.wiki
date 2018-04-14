@@ -1,6 +1,8 @@
 ## Output binding
 
 * Add the ```MqttAttribute``` to one of your functions parameters
+* Use one of the constructor overloads to configure
+* Usually it is sufficient to add one ore more topics to the attribute
 * Make sure the type of the parameter is ```IMqttMessage``` and marked as ```out```
 
 ## Example
