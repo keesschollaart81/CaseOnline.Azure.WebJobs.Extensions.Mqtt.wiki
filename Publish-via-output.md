@@ -16,7 +16,6 @@ public static void SimpleFunction(
 
 ```
 
-
 ## Connection
 
 The connection to the MQTT broker is made when the first message is published and then reused/kept open for later messages.
