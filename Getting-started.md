@@ -7,17 +7,17 @@
 - When deploying/running on Azure, make sure the application-setting ```FUNCTIONS_EXTENSION_VERSION``` to ```beta```. 
 
 ## The Connectionstring  
-The default name/key for the connectionstring is 'MqttConnection'.
+The default name/key for the connectionstring is ```MqttConnection```.
 
 The available parts are:
-    - Server (just the dns/hostname)
-    - Username (string, optional)
-    - Password (string, optional)
-    - Port (integer, optional, defaults to 1883 or 8883 when tls=true)
-    - Tls (boolean, optional, defaults to false)
-    - ClientId (string, optional, defaults to a random Guid)
+*  Server (just the dns/hostname)
+* Username (string, optional)
+* Password (string, optional)
+* Port (integer, optional, defaults to 1883 or 8883 when tls=true)
+* Tls (boolean, optional, defaults to false)
+* ClientId (string, optional, defaults to a random Guid)
 	
-## Eaxample Connectionstring:
+## Example Connectionstring:
 
 ```
 { 
@@ -26,3 +26,7 @@ The available parts are:
 	}
 }
 ```
+
+## Multiple connections
+
+Is is possible to work with multiple connections but it is also possible to reuse connections for multiple triggers or outputs. When adding a second connectionstring to your settings make sure to point to this connectionstring using the ConnectionString property on the Mqtt(Trigger) attribute.
