@@ -1,6 +1,6 @@
 ## Prerequisites
 - Create an Azure Function using [Visual Studio](https://docs.microsoft.com/en-us/azure/azure-functions/functions-develop-vs) or using [Visual Studio Code](https://code.visualstudio.com/tutorials/functions-extension/getting-started)
-- Make sure your ```Microsoft.NET.Sdk.Functions``` package version is **1.0.12** or higher
+- Make sure your ```Microsoft.NET.Sdk.Functions``` package version is **1.0.13** or higher
 - For local development: Make sure your Functions SDK is up to date (make sure you have V2 installed) [[howto-1](https://github.com/Azure/azure-functions-core-tools#installing) & [howto-2](https://docs.microsoft.com/en-us/azure/azure-functions/functions-run-local#version-2x-runtime)]
 - Install the [CaseOnline.Azure.WebJobs.Extensions.Mqtt](https://www.nuget.org/packages/CaseOnline.Azure.WebJobs.Extensions.Mqtt/) NuGet package in you Functions Project
 - Add a connectionstring to your 'local.settings.json' during development time or in Azure to your Application Settings
