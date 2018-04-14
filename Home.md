@@ -1,1 +1,1 @@
-Welcome to the CaseOnline.Azure.WebJobs.Extensions.Mqtt wiki!
+Start with **[Getting Started](../Getting-started)**
