@@ -4,6 +4,8 @@
 
 **[Subscribe via trigger](Subscribe-via-trigger)**
 
+**[Troubleshooting](Troubleshooting)**
+
 ***
 
 [Custom connection](Custom-connection)
