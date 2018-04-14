@@ -1,1 +1,1 @@
-Start with **[Getting Started](../Getting-started)**
+Start with **[Getting Started](../Getting-started)** or go to the **[home of this project](../../)**
