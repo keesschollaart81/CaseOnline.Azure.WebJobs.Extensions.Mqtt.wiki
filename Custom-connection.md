@@ -16,4 +16,4 @@ public static void MyFunction([MqttTrigger(typeof(MyMqttConfigProvider))]IqttMes
      
 In your implementation of ```ICreateMqttConfig``` you need to return an instance of abstract class ```CustomMqttConfig``` which requires you to implement a property of type ```IManagedMqttClientOptions```. Examples on how to build an instance of ```IManagedMqttClientOptions``` are available in the  [ManagedClient wiki of MQTTnet](https://github.com/chkr1011/MQTTnet/wiki/Client).
 
-An example of this custom client configuration is implemented in [this function](./src/ExampleFunctions/ExampleFunctions.cs#L34). 
+An example of this custom client configuration is implemented in [this function](../../tree/master/src/ExampleFunctions/ExampleFunctions.cs#L25). 
