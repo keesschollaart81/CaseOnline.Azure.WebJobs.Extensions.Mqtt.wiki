@@ -17,14 +17,16 @@ The available parts are:
 * Tls (boolean, optional, defaults to false)
 * ClientId (string, optional, defaults to a random Guid)
 	
-## Example Connectionstring:
+## Example Connectionstring
 
+This is an example of the local.settings.json file
 ```
 { 
 	"Values": {
 		"MqttConnection": "Server=<<my.mqttserver.com>>;Username=<<username>>;Password=<<password>>"
 	}
 }
+
 ```
 
 ## Multiple connections
