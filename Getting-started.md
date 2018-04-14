@@ -1,1 +1,28 @@
-Welcome to the CaseOnline.Azure.WebJobs.Extensions.Mqtt wiki!
+## Prerequisites
+- Create an Azure Function using [Visual Studio](https://docs.microsoft.com/en-us/azure/azure-functions/functions-develop-vs) or using [Visual Studio Code](https://code.visualstudio.com/tutorials/functions-extension/getting-started)
+- Make sure your ```Microsoft.NET.Sdk.Functions``` package version is **1.0.12** or higher
+- For local development: Make sure your Functions SDK is up to date (make sure you have V2 installed) [[howto](https://github.com/Azure/azure-functions-core-tools#installing)]
+- Install the [CaseOnline.Azure.WebJobs.Extensions.Mqtt](https://www.nuget.org/packages/CaseOnline.Azure.WebJobs.Extensions.Mqtt/) NuGet package in you Functions Project
+- Add a connectionstring to your 'local.settings.json' during development time or in Azure to your Application Settings
+- When deploying/running on Azure, make sure the application-setting ```FUNCTIONS_EXTENSION_VERSION``` to ```beta```. 
+
+## The Connectionstring  
+The default name/key for the connectionstring is 'MqttConnection'.
+
+The available parts are:
+    - Server (just the dns/hostname)
+    - Username (string, optional)
+    - Password (string, optional)
+    - Port (integer, optional, defaults to 1883 or 8883 when tls=true)
+    - Tls (boolean, optional, defaults to false)
+    - ClientId (string, optional, defaults to a random Guid)
+	
+## Eaxample Connectionstring:
+
+```
+{ 
+	"Values": {
+		"MqttConnection": "Server=<<my.mqttserver.com>>;Username=<<username>>;Password=<<password>>"
+	}
+}
+```
