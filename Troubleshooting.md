@@ -20,10 +20,29 @@ Example host.json:
 
 ## Azure
 
+Monitor recent runs:
 * Go to the Function in the Azure Portal
+* Click to the monitor menu item
+* See if the Function has run recently
+
+If not:
+
 * Go to the 'Platform features' tab
+* Make sure Application Insights is enabled for this function
 * Open the 'Diagnostics Logs'
 * Set 'Application Logging' to 'on' with the desired loglevel
-* Go back to the 'Platform features' tab
-* Open 'Advanced Tooling (Kudu)'
-* 
+* Restart your function
+
+When using Application Insights:
+
+* Go to Application Insights and take a look at the logging
+
+When **not** using Application Insights:
+ 
+* Go to the 'Platform features' tab
+* Click 'Advanced Tools (Kudu)'
+* In Kudu, go to the Debug Console
+* Read the logfiles in 
+     * ```home\LogFiles```
+     * ```home\LogFiles\Application\Functions\Host```
+     * ```home\LogFiles\Application\Functions\function\<<yourfucntionname>>``` 
