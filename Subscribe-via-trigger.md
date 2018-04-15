@@ -2,7 +2,8 @@
 
 * Add the ```MqttTriggerAttribute``` to one of your functions parameters
 * Use one of the constructor overloads to configure
-* Usually it is sufficient to add one ore more topics to the attribute
+    * The first constructor only requires one or more topic-names (eg: "my/topic/#")
+    * The second (more advanced) constructor requires a Type which you then have to implement [more on this](Custom-connection)
 * Make sure the type of the parameter is ```IMqttMessage```
 
 ## Example
