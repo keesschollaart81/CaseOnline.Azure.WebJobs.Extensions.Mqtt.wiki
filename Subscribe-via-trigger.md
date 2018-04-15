@@ -2,12 +2,13 @@
 
 * Add the ```MqttTriggerAttribute``` to one of your functions parameters
 * Use one of the constructor overloads to configure
-    * The first constructor only requires one or more topic-names (eg: "my/topic/#")
+    * The first/simple constructor only requires one or more topic-names (eg: "my/topic/#")
     * The second (more advanced) constructor requires a Type which you then have to implement [more on this](Custom-connection)
 * Make sure the type of the parameter is ```IMqttMessage```
 
 ## Example
 
+This an example of a Function triggered by messages published on the "testtopic/in" topic using the simple constructor:
 ``` csharp
 [FunctionName("SimpleFunction")]
 public static void SimpleFunction(
