@@ -12,12 +12,23 @@ This is an example of an Azure Function running based on a timer trigger publish
 ``` csharp
 [FunctionName("SimpleFunction")]
 public static void SimpleFunction(
-        [TimerTrigger("0 */5 * * * *")]TimerInfo timer,
-        [Mqtt] out IMqttMessage outMessage)
-    {
-        outMessage = new MqttMessage("testtopic/out", new byte[] { }, MqttQualityOfServiceLevel.AtLeastOnce, true);
-    }
+    [TimerTrigger("0 */5 * * * *")]TimerInfo timer,
+    [Mqtt] out IMqttMessage outMessage)
+{
+    outMessage = new MqttMessage("testtopic/out", new byte[] { }, MqttQualityOfServiceLevel.AtLeastOnce, true);
+}
+```
 
+It is also possible to output multiple messages in a single functions run using the ICollector output:
+``` csharp
+[FunctionName("TimerFunction")]
+public static void TimerFunction( 
+    [TimerTrigger("0 * * * * *")]TimerInfo timerInfo,
+    [Mqtt] ICollector<IMqttMessage> outMessages)
+{
+    outMessages.Add(new MqttMessage("topic/one", body, MqttQualityOfServiceLevel.AtLeastOnce, true));
+    outMessages.Add(new MqttMessage("topic/two", body, MqttQualityOfServiceLevel.AtLeastOnce, true));
+}
 ```
 
 ## Connection
