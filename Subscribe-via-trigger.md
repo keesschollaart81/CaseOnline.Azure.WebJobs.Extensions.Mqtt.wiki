@@ -23,5 +23,9 @@ public static void SimpleFunction(
 
 ## Connection
 
-The connection to the MQTT broker is made when the function boots. Internally this is implemented using [MQTTNet's Managed Client](https://github.com/chkr1011/MQTTnet/wiki/ManagedClient) which manages the connections state.
+The connection to the MQTT broker is made when the function boots. Connections can only be used by **one** MqttTrigger. It is possible to reuse connections for outputs/publishing messages. 
+
+Internally the MQTT connection is managed by [MQTTNet's Managed Client](https://github.com/chkr1011/MQTTnet/wiki/ManagedClient).
+
+
 
