@@ -12,7 +12,7 @@ Server=<<iothub-host>>.azure-devices.net;Tls=true;Username=<<iothub-host>>.azure
 
 ## Example implementations
 
-These two functions show how to process messages and method calls from IoT Hub. They are implemented in the [example project](../../blob/master/src/ExampleFunctions/ExampleIoTHubFunctions.cs#L17-L42)
+These two functions show how to process messages and method calls from IoT Hub. They are implemented in the [example project](../blob/master/src/ExampleFunctions/ExampleIoTHubFunctions.cs#L17-L42)
 
 ``` csharp
 [FunctionName("CloudToDeviceMessages")]
