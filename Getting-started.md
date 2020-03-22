@@ -22,7 +22,9 @@ The available parts are:
 This is an example of the local.settings.json file
 ```
 { 
+        "IsEncrypted": false,
 	"Values": {
+                "AzureWebJobsStorage": "UseDevelopmentStorage=true",
 		"MqttConnection": "Server=<<my.mqttserver.com>>;Username=<<username>>;Password=<<password>>"
 	}
 }
